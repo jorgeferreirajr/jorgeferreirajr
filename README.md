@@ -1,16 +1,33 @@
-## Hi there 👋
+# Jorge Ferreira
 
-<!--
-**jorgeferreirajr/jorgeferreirajr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer building open-source tools, technical communities, and knowledge ecosystems through [Polaris](https://github.com/polaris-open).
 
-Here are some ideas to get you started:
+I’m interested in software engineering, architecture, AI-assisted development, open source, and better ways to share technical knowledge with the community.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+
+- Building Polaris as an open-source community and technical knowledge hub
+- Exploring software development practices with AI, agents, and more collaborative workflows
+- Creating tools, guides, templates, and playbooks for developers
+- Turning technical knowledge into something more open, organized, versioned, and reusable
+
+## Building
+
+- [Polaris](https://github.com/polaris-open) — open-source community, knowledge hub, and technical ecosystem
+- Open initiatives connecting software engineering, AI, learning, and community
+- Resources, references, and projects to support developers at different stages of their careers
+
+## Topics I care about
+
+- Software engineering
+- Software architecture
+- AI-assisted development
+- Agentic workflows
+- Open source
+- Technical communities
+- Developer education
+- Knowledge ecosystems
+
+## Elsewhere
+
+[Website](https://jorgeferreira.com.br) · [LinkedIn](https://www.linkedin.com/in/jorgeinacioferreirajr)
